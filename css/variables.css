@@ -1,0 +1,22 @@
+:root {
+  --color-cream: #fff8f0;
+  --color-pink: #ffe4ec;
+  --color-pink-deep: #f5c6d6;
+  --color-rose: #e8a0b4;
+  --color-rose-dark: #d4849a;
+  --color-text: #5c4033;
+  --color-text-soft: #8b6f5e;
+  --color-letter-bg: #fffbf7;
+  --color-letter-border: #f0ddd4;
+
+  --font-handwritten: "Caveat", cursive;
+  --font-serif: "Lora", Georgia, serif;
+
+  --duration-slow: 18s;
+  --duration-medium: 12s;
+  --duration-fast: 6s;
+  --ease-gentle: ease-in-out;
+
+  --title-size: clamp(2.4rem, 8vw, 4.2rem);
+  --subtitle-size: clamp(1.8rem, 6vw, 3rem);
+}

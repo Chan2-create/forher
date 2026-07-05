@@ -1,0 +1,61 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  min-height: 100%;
+  font-family: var(--font-serif);
+  color: var(--color-text);
+  background: linear-gradient(160deg, var(--color-cream) 0%, var(--color-pink) 55%, #ffd9e8 100%);
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+#petals-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.screen {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  transition: opacity 0.3s var(--ease-gentle);
+}
+
+.screen.hidden {
+  opacity: 0;
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  visibility: hidden;
+}
+
+.screen.visible {
+  opacity: 1;
+  pointer-events: auto;
+  visibility: visible;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--color-rose);
+  outline-offset: 3px;
+}

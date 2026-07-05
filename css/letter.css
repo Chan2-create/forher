@@ -1,0 +1,127 @@
+.letter-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2.5rem 1.25rem 3rem;
+}
+
+.letter-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+}
+
+.letter-card {
+  position: relative;
+  background: var(--color-letter-bg);
+  border: 1px solid var(--color-letter-border);
+  border-radius: 4px;
+  padding: 3rem 2.25rem 2.5rem;
+  z-index: 1;
+  max-height: min(72vh, 640px);
+  overflow-y: auto;
+}
+
+.letter-corner {
+  position: absolute;
+  pointer-events: none;
+  z-index: 2;
+  line-height: 1;
+}
+
+.letter-corner .png-sticker {
+  display: inline-flex;
+}
+
+.letter-corner .png-sticker--md {
+  width: 56px;
+  height: 56px;
+}
+
+.letter-corner--tl {
+  top: -12px;
+  left: -12px;
+  transform: rotate(-8deg);
+}
+
+.letter-corner--tr {
+  top: -12px;
+  right: -12px;
+  transform: rotate(8deg);
+}
+
+.letter-corner--bl {
+  bottom: -12px;
+  left: -12px;
+  transform: rotate(6deg);
+}
+
+.letter-corner--br {
+  bottom: -12px;
+  right: -12px;
+  transform: rotate(-6deg);
+}
+
+.letter-greeting {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+  color: var(--color-text);
+}
+
+.letter-body {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--color-text);
+}
+
+.letter-body p {
+  margin-bottom: 1rem;
+}
+
+.letter-body p:last-child {
+  margin-bottom: 0;
+}
+
+.letter-signoff {
+  margin-top: 1.75rem;
+  font-style: italic;
+  color: var(--color-text-soft);
+}
+
+.continue-btn {
+  margin-top: 2rem;
+  padding: 0.85rem 2.25rem;
+  font-family: var(--font-handwritten);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text);
+  background: rgba(255, 255, 255, 0.5);
+  border: 1.5px solid var(--color-rose);
+  border-radius: 999px;
+  transition: background 0.25s var(--ease-gentle), color 0.25s var(--ease-gentle);
+}
+
+.continue-btn:hover {
+  background: var(--color-rose);
+  color: #fff;
+}
+
+.continue-btn:active {
+  background: var(--color-rose-dark);
+  color: #fff;
+}
+
+@media (max-width: 480px) {
+  .letter-card {
+    padding: 2.5rem 1.5rem 2rem;
+  }
+
+  .letter-body {
+    font-size: 1rem;
+  }
+}
